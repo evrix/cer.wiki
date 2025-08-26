@@ -7,10 +7,10 @@
 - [Comunità energetiche: al via il bando per i comuni fino a 50mila abitanti](https://biblus.acca.it/notizie/comunita-energetiche-al-via-il-bando-per-i-comuni-fino-a-50mila-abitanti/)
 
 ## bignamino
- - [bignami cer](<docs/bignami CER.pdf>)
+ - [bignami cer](</cer/docs/bignami CER.pdf>)
 
 ## libro
- - [Cuocolo Lorenzo, Giampellegrini Pietro Paolo, Granato Oriana - Le comunita energetiche rinnovabili](/docs/cer.epub)
+ - [Cuocolo Lorenzo, Giampellegrini Pietro Paolo, Granato Oriana - Le comunita energetiche rinnovabili](docs/cer.epub)
 
 ## elenco di leggi e regolamenti
 rivisti e sottolineati.
