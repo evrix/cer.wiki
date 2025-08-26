@@ -1,3 +1,5 @@
+<base target="_blank" rel="noopener noreferrer" />
+
 # Comunità Energetiche Rinnovabili
 - [Come creare una CER](https://biblus.acca.it/come-creare-una-comunita-energetica-rinnovabile/)
 - [CER a iniziativa pubblica: come costituire una Comunità energetica in partenariato pubblico-privato](https://biblus.acca.it/notizie/cer-a-iniziativa-pubblica-come-costituire-una-comunita-energetica-in-partenariato-pubblico-privato/)
