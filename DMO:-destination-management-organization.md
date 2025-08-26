@@ -1,2 +1,0 @@
-# [Promozione dell’attrattività turistica del territorio attraverso il cofinanziamento di progetti presentati dalle DMO](https://www.lazioeuropa.it/bandi/promozione-dellattrattivita-turistica-del-territorio-attraverso-il-cofinanziamento-di-progetti-presentati-dalle-dmo/)
- - [Alta Ciociaria, authentic life](https://www.altaciociaria.it/)
