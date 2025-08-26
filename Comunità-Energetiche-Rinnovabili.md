@@ -10,7 +10,7 @@
  - [bignami cer](<docs/bignami CER.pdf>)
 
 ## libro
- - [Cuocolo Lorenzo, Giampellegrini Pietro Paolo, Granato Oriana - Le comunita energetiche rinnovabili](docs/cer.epub)
+ - [Cuocolo Lorenzo, Giampellegrini Pietro Paolo, Granato Oriana - Le comunita energetiche rinnovabili](/docs/cer.epub)
 
 ## elenco di leggi e regolamenti
 rivisti e sottolineati.
